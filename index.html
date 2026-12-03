@@ -1152,9 +1152,9 @@ dialog.promo::backdrop{background:rgba(10,12,14,.6);backdrop-filter:blur(4px)}
 
 <dialog class="promo" id="promo" aria-labelledby="prTit">
   <div class="pr" tabindex="-1" autofocus>
-    <button type="button" class="pr-x" id="prX" aria-label="Fechar condições de novembro"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
+    <button type="button" class="pr-x" id="prX" aria-label="Fechar condições de dezembro"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12"/></svg></button>
     <div class="pr-top">
-      <span class="pr-kick"><i></i>Condição comercial · Nov.26</span>
+      <span class="pr-kick"><i></i>Condição comercial · Dez.26</span>
       <h2 class="pr-tit" id="prTit">É hora de <em>acelerar.</em> 🚀</h2>
     </div>
 
@@ -1169,7 +1169,7 @@ dialog.promo::backdrop{background:rgba(10,12,14,.6);backdrop-filter:blur(4px)}
           <div><h3 class="pr-nome">Edge</h3><p class="pr-loc">São José dos Pinhais</p></div>
           <span class="pr-selo">Maior bônus</span>
         </div>
-        <div class="pr-bonus"><span class="pr-bl">Bateu, levou</span><strong><sup>R$</sup>1.500</strong><span>por venda, válido para as <b>vendas de novembro</b></span></div>
+        <div class="pr-bonus"><span class="pr-bl">Bateu, levou</span><strong><sup>R$</sup>1.500</strong><span>por venda, válido para as <b>vendas de dezembro</b></span></div>
         <div class="pr-esc dois" aria-label="Comissão do Edge">
           <div class="pr-deg"><b>4% + 1%</b><small>Todas as vendas</small></div>
           <div class="pr-deg"><b>5,5%</b><small>A partir de 20 vendas</small></div>
@@ -1196,7 +1196,7 @@ dialog.promo::backdrop{background:rgba(10,12,14,.6);backdrop-filter:blur(4px)}
     </div>
   </div>
 </dialog>
-<button type="button" class="pr-fab" id="prFab" hidden aria-label="Ver condições comerciais de novembro"><i aria-hidden="true">🔥</i><span>Condições de <b>novembro</b></span></button>
+<button type="button" class="pr-fab" id="prFab" hidden aria-label="Ver condições comerciais de dezembro"><i aria-hidden="true">🔥</i><span>Condições de <b>dezembro</b></span></button>
 
 
 <script>
@@ -2142,8 +2142,8 @@ document.addEventListener("click", ev => {
 /* ----- Pop-up da condição comercial do mês -----
    Para a próxima campanha: troque o conteúdo do <dialog id="promo"> e as datas abaixo.
    Depois de PROMO_ATE, o pop-up e o botão flutuante somem sozinhos. */
-const PROMO_ID = "nov26";
-const PROMO_ATE = new Date("2026-11-30T23:59:59-03:00");
+const PROMO_ID = "dez26";
+const PROMO_ATE = new Date("2026-12-31T23:59:59-03:00");
 (function(){
   const pdlg = $("#promo"), fab = $("#prFab");
   if(!pdlg || Date.now() > PROMO_ATE.getTime()) return;
